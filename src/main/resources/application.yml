@@ -1,3 +1,10 @@
 spring:
-    application:
-        name: Config Server
+  application:
+    name: configserver
+  config:
+    name: configserver
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/viditpawar0/sb-config-repo.git
